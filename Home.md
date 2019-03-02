@@ -1,4 +1,4 @@
-## Lab 6-Simple Robot Sensing and Movement 
+# Lab 6-Simple Robot Sensing and Movement 
 #By: Kennedy Krieg, Payton Suellentrop, Courtney Conklin
 #Summary 
 The first objective of this lab included reading the line following sensor output using the Arduino as well as making sure that the robot can detect between black tape and the tile floor using Arduino. This was accomplished by recording different voltage signals and writing code in Arduino. The second objective of this lab was to write a code to control the movement of the robot to make it go forward, backwards, turn and stop. 
