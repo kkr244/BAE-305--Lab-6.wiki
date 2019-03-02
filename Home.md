@@ -25,6 +25,9 @@ Part 2:
 5. Write code to make the robot drive forward 10 feet and then reverse back 10 feet. 
 6. Show the ability of the robot to complete this task to the TA. 
 7. Write code to make the robot drive straight for 5 feet and then stop once it drives over the electrical tape. Use the voltage values from part 1 to complete this step. 
-8. Demonstrate the functionality of the robot to the TA. 
+8. Demonstrate the functionality of the robot to the TA.
+ 
 #Test Results 
+- 
 #Discussion 
+- 
