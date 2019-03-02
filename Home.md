@@ -27,7 +27,7 @@ Part 2:
 7. Write code to make the robot drive straight for 5 feet and then stop once it drives over the electrical tape. Use the voltage values from part 1 to complete this step. 
 8. Demonstrate the functionality of the robot to the TA.
  
-#Test Results 
-- 
-#Discussion 
-- 
+# Test Results 
+
+# Discussion 
+
