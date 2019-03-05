@@ -50,4 +50,4 @@ Forward then Stop
 ![](http://i350.photobucket.com/albums/q405/kkr244/lab%206%20fwd%20and%20stop_zpslk2l1hqa.jpg)
 
 # Discussion 
-The minimum output for the robot to move forward is about 70% of the max parameter. The max parameter is 255. The sensors will start moving at about 40% but the robot will not move yet due to friction. The time it took our robot to go 10 feet for a slow, medium, and fast speed were 41.49 seconds, 19.26 seconds, and 7.92 seconds. 
+Our cutoff value to distinguish between tape and no tape is 3.35. The minimum output for the robot to move forward is about 70% of the max parameter. The max parameter is 255. The sensors will start moving at about 40% but the robot will not move yet due to friction. The time it took our robot to go 10 feet for a slow, medium, and fast speed were 41.49 seconds, 19.26 seconds, and 7.92 seconds. 
