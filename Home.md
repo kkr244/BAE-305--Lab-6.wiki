@@ -28,6 +28,26 @@ Part 2:
 8. Demonstrate the functionality of the robot to the TA.
  
 # Test Results 
+Part 1:
+
+![](http://i350.photobucket.com/albums/q405/kkr244/table%20part%201_zpscd2ivwf9.jpg)
+
+Part 2:
+Straight
+
+![](http://i350.photobucket.com/albums/q405/kkr244/lab%206%20straight_zpskyuylmnc.jpg)
+
+Square
+
+![](http://i350.photobucket.com/albums/q405/kkr244/lab%206%20turning_zpsfttr5xcf.jpg)
+
+Forward and Reverse
+
+![](http://i350.photobucket.com/albums/q405/kkr244/lab%206%20fwd%20and%20rev_zpseqil1sdh.jpg)
+
+Forward then Stop
+
+![](http://i350.photobucket.com/albums/q405/kkr244/lab%206%20fwd%20and%20stop_zpslk2l1hqa.jpg)
 
 # Discussion 
 
